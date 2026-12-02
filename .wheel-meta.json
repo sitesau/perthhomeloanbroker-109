@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1071,
+  "structure": "umbrella",
+  "slug": "perthhomeloanbroker-109",
+  "project": "finance-broker-perth-planning-guide-ede80b5a082a6dbd3b6bda1f0f2",
+  "parent_t1_ref": "perthhomeloanbroker-154",
+  "node_role": "feeder",
+  "money_target": "perthhomeloanbroker.com.au",
+  "primary_kw": "finance broker perth planning guide",
+  "intended_url": "https://aumedia.neocities.org/finance-broker-perth-planning-guide-ede80b5a082a6dbd3b6bda1f0f2/",
+  "tier": "T2",
+  "writeback_nonce": "e200347ad569968e",
+  "links": [
+    {
+      "target_url": "http://finance-broker-perth-budget-tips-39609a9c695cfb4b7a73e69cf63be5.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "a guide to finance broker perth budget tips",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
